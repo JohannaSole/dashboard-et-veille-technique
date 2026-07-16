@@ -4,7 +4,7 @@ pandas==2.2.2
 scikit-learn==1.6.1
 lightgbm==4.6.0
 httpx==0.28.1
-streamlit==1.45.0
+streamlit==1.54.0
 shap==0.47.2
 matplotlib==3.10.1
 seaborn==0.13.2
